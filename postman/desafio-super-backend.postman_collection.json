@@ -1,0 +1,57 @@
+{
+	"info": {
+		"_postman_id": "5eadfefc-ccef-49f9-b190-e1e5da65cbe8",
+		"name": "desafio-super-backend",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "34780718"
+	},
+	"item": [
+		{
+			"name": "SubadquirinteA",
+			"item": []
+		},
+		{
+			"name": "Create Withdraw",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer 1|9Ooa6srNGQg3XEmGlLCFx9p2yLr7irDK1HXGB4YKff1d4d86",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"amount\": 500.00,\r\n    \"bank_code\": \"260\",\r\n    \"agency\": \"0001\",\r\n    \"account_number\": \"12345-6\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/withdraw",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"withdraw"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

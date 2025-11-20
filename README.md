@@ -88,6 +88,15 @@ Para garantir a estabilidade dos testes e a validação da lógica arquitetural,
 
 ## Documentação da API
 
+Para facilitar os testes e a avaliação da API, uma Coleção do Postman totalmente configurada foi incluída neste repositório.
+
+1. Localize o arquivo `postman/desafio-super-backend.postman_collection.json` na raiz do projeto.
+2. Abra o Postman e clique no botão **Import**.
+3. Arraste e solte o arquivo para dentro do Postman.
+4. Todos os endpoints (PIX, Saque) já estão pré-configurados.
+
+> **Nota:** Lembre-se de atualizar o cabeçalho `Authorization` nas requisições com o Bearer Token gerado durante o processo de seeding do banco de dados (`php artisan migrate:fresh --seed`).
+
 Headers Obrigatórios:
 * Authorization: Bearer <SEU_TOKEN>
 * Accept: application/json
