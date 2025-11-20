@@ -5,7 +5,7 @@ Este repositório contém a implementação de uma API RESTful desenvolvida em L
 ## Tecnologias Utilizadas
 
 * Linguagem: PHP 8.2+
-* Framework: Laravel 10
+* Framework: Laravel 12
 * Banco de Dados: MySQL 8
 * Processamento Assíncrono: Laravel Queues (Database Driver)
 
